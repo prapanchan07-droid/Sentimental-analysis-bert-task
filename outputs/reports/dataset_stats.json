@@ -1,0 +1,53 @@
+{
+  "splits": {
+    "train": {
+      "samples": 45615,
+      "class_counts": {
+        "Negative": 7093,
+        "Neutral": 20673,
+        "Positive": 17849
+      },
+      "missing_text": 0,
+      "empty_text": 0,
+      "missing_label": 0,
+      "duplicate_texts": 29,
+      "duplicate_rows": 26,
+      "words_mean": 19.24,
+      "words_max": 35
+    },
+    "validation": {
+      "samples": 2000,
+      "class_counts": {
+        "Negative": 312,
+        "Neutral": 869,
+        "Positive": 819
+      },
+      "missing_text": 0,
+      "empty_text": 0,
+      "missing_label": 0,
+      "duplicate_texts": 0,
+      "duplicate_rows": 0,
+      "words_mean": 19.44,
+      "words_max": 31,
+      "texts_also_in_train": 0
+    },
+    "test": {
+      "samples": 12284,
+      "class_counts": {
+        "Negative": 3972,
+        "Neutral": 5937,
+        "Positive": 2375
+      },
+      "missing_text": 0,
+      "empty_text": 0,
+      "missing_label": 0,
+      "duplicate_texts": 0,
+      "duplicate_rows": 0,
+      "words_mean": 14.86,
+      "words_max": 32,
+      "texts_also_in_train": 0
+    }
+  },
+  "total_samples": 59899,
+  "train_rows_after_cleaning": 45589
+}

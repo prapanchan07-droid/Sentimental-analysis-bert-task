@@ -7,6 +7,6 @@ data/*
 !data/.gitkeep
 models/*
 !models/.gitkeep
-outputs/train.log
+outputs/train*.log
 outputs/reports/test_predictions.csv
 outputs/misclassified/*.csv

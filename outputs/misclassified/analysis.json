@@ -1,0 +1,83 @@
+{
+  "total_test_samples": 12284,
+  "total_misclassified": 3653,
+  "error_rate": 0.29737870400521005,
+  "confusion_pairs": [
+    {
+      "actual": "Neutral",
+      "predicted": "Negative",
+      "count": 1124
+    },
+    {
+      "actual": "Negative",
+      "predicted": "Neutral",
+      "count": 920
+    },
+    {
+      "actual": "Neutral",
+      "predicted": "Positive",
+      "count": 824
+    },
+    {
+      "actual": "Positive",
+      "predicted": "Neutral",
+      "count": 614
+    },
+    {
+      "actual": "Negative",
+      "predicted": "Positive",
+      "count": 113
+    },
+    {
+      "actual": "Positive",
+      "predicted": "Negative",
+      "count": 58
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Negation",
+      "errors": 710,
+      "test_samples": 2158,
+      "error_rate_with": 0.3290083410565338,
+      "error_rate_without": 0.29063796168279676
+    },
+    {
+      "pattern": "Possible sarcasm cue",
+      "errors": 53,
+      "test_samples": 146,
+      "error_rate_with": 0.363013698630137,
+      "error_rate_without": 0.2965892239248641
+    },
+    {
+      "pattern": "Mixed or contrastive (but, though ...)",
+      "errors": 228,
+      "test_samples": 721,
+      "error_rate_with": 0.31622746185852985,
+      "error_rate_without": 0.29620340742021967
+    },
+    {
+      "pattern": "Question",
+      "errors": 410,
+      "test_samples": 1382,
+      "error_rate_with": 0.29667149059334297,
+      "error_rate_without": 0.2974683544303797
+    },
+    {
+      "pattern": "Hashtag (context outside the words)",
+      "errors": 1441,
+      "test_samples": 4825,
+      "error_rate_with": 0.29865284974093265,
+      "error_rate_without": 0.29655449792197347
+    },
+    {
+      "pattern": "Very short (6 words or fewer)",
+      "errors": 218,
+      "test_samples": 828,
+      "error_rate_with": 0.2632850241545894,
+      "error_rate_without": 0.2998428770949721
+    }
+  ],
+  "high_confidence_errors": 716,
+  "neutral_involved_share": 0.9531891595948535
+}

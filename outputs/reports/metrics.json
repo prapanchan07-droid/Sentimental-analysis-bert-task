@@ -1,0 +1,56 @@
+{
+  "samples": 12284,
+  "accuracy": 0.70262129599479,
+  "per_class": {
+    "Negative": {
+      "precision": 0.7131764134918709,
+      "recall": 0.7399295065458208,
+      "f1-score": 0.7263066847893241,
+      "support": 3972.0
+    },
+    "Neutral": {
+      "precision": 0.7222523990584827,
+      "recall": 0.6718881590028634,
+      "f1-score": 0.6961605584642234,
+      "support": 5937.0
+    },
+    "Positive": {
+      "precision": 0.6450757575757575,
+      "recall": 0.7170526315789474,
+      "f1-score": 0.6791625124626122,
+      "support": 2375.0
+    }
+  },
+  "macro_avg": {
+    "precision": 0.6935015233753704,
+    "recall": 0.7096234323758773,
+    "f1-score": 0.7005432519053866,
+    "support": 12284.0
+  },
+  "weighted_avg": {
+    "precision": 0.7043962985869706,
+    "recall": 0.70262129599479,
+    "f1-score": 0.7026218133086938,
+    "support": 12284.0
+  },
+  "official_tweeteval_macro_recall": 0.7096234323758773,
+  "confusion_matrix": [
+    [
+      2939,
+      920,
+      113
+    ],
+    [
+      1124,
+      3989,
+      824
+    ],
+    [
+      58,
+      614,
+      1703
+    ]
+  ],
+  "majority_baseline_accuracy": 0.4833116248778899,
+  "evaluated_at": "2026-12-18T22:05:38"
+}
